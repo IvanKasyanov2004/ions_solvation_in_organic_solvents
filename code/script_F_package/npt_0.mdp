@@ -1,0 +1,46 @@
+title		= NPT0 
+;define		= -DPOSRES	; position restrain the protein
+; Run parameters
+integrator	= md-vv		; leap-frog integrator
+nsteps		= 250000	; 250 ps
+dt		    = 0.001		; 1 fs
+; Output control
+nstxout		= 5000		; save coordinates every 5 ps (2x чаще)
+nstvout		= 5000		; save velocities every 5 ps
+nstenergy	= 5000		; save energies every 5 ps
+nstlog		= 5000		; update log file every 5 ps
+; Bond parameters
+;continuation	        = no		; first dynamics run
+;constraint_algorithm    = lincs	    ; holonomic constraints 
+;constraints	            = all-bonds	; all bonds (even heavy atom-H bonds) constrained
+;lincs_iter	            = 1		    ; accuracy of LINCS
+;lincs_order	            = 4		    ; also related to accuracy
+; Neighborsearching
+cutoff-scheme   = Verlet
+verlet-buffer-tolerance = -1
+ns_type		    = grid		; search neighboring grid cells
+nstlist		    = 10		; 20 fs, largely irrelevant with Verlet
+rcoulomb	    = 1.0		; short-range electrostatic cutoff (in nm)
+rvdw		    = 1.0		; short-range van der Waals cutoff (in nm)
+rlist 		=   1.0
+; Electrostatics
+coulombtype	    = Cut-off
+; Temperature coupling is on
+tcoupl		= nose-hoover
+tc-grps		= other
+tau_t		= 10
+ref_t		= 4
+; Pressure coupling
+pcoupl		        = MTTK
+pcoupltype	        = isotropic
+tau_p		        = 5
+ref_p		        = 3000.0
+compressibility     = 4.5e-5
+; Periodic boundary conditions
+pbc		= xyz
+; Dispersion correction
+DispCorr	= EnerPres
+; Velocity generation
+gen_vel		= yes
+gen_temp	= 8
+gen_seed	= -1

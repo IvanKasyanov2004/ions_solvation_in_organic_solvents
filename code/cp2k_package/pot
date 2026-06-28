@@ -1,0 +1,84 @@
+# URL: https://cp2k-basis.pierrebeaujean.net/api/pseudopotentials/ALL/data?elements=H,C,N
+# BUILD: 06/08/2024 @ 14:19
+# FETCHED: 06/01/2025 @ 02:08
+# ---
+# H [0|1s]
+# SOURCE: https://github.com/cp2k/cp2k/raw/ac0226eb549c7ef1ea50d0597d545f29d4c8fc87/data/POTENTIAL_UZH#L16
+H  ALLELECTRON ALL
+1 0 0
+      0.20000000   0
+     0
+# C [0|4s2p]
+# SOURCE: https://github.com/cp2k/cp2k/raw/ac0226eb549c7ef1ea50d0597d545f29d4c8fc87/data/POTENTIAL_UZH#L36
+C  ALLELECTRON ALL
+4 2 0
+      0.34883045   0
+     0
+# N [0|4s3p]
+# SOURCE: https://github.com/cp2k/cp2k/raw/ac0226eb549c7ef1ea50d0597d545f29d4c8fc87/data/POTENTIAL_UZH#L40
+N  ALLELECTRON ALL
+4 3 0
+      0.28917923   0
+     0
+# O [0|4s4p]
+# SOURCE: https://github.com/cp2k/cp2k/raw/ac0226eb549c7ef1ea50d0597d545f29d4c8fc87/data/POTENTIAL_UZH#L44
+O  ALLELECTRON ALL
+4 4 0
+      0.24762086   0
+     0
+# P [0|6s9p]
+# SOURCE: https://github.com/cp2k/cp2k/raw/ac0226eb549c7ef1ea50d0597d545f29d4c8fc87/data/POTENTIAL_UZH#L72
+P  ALLELECTRON ALL
+6 9 0
+      0.43000000   0
+     0
+
+# Li [0|3s]
+# SOURCE: https://github.com/cp2k/cp2k/raw/4e96ea1a003ec3cd53f7ede84b94999600d7b010/data/POTENTIAL_UZH#L24
+Li  ALLELECTRON ALL
+3 0 0
+      0.40000000   0
+     0
+# F [0|4s5p]
+# SOURCE: https://github.com/cp2k/cp2k/raw/4e96ea1a003ec3cd53f7ede84b94999600d7b010/data/POTENTIAL_UZH#L48
+F  ALLELECTRON ALL
+4 5 0
+      0.21852465   0
+     0
+# Si [0|6s8p]
+# SOURCE: https://github.com/cp2k/cp2k/raw/4e96ea1a003ec3cd53f7ede84b94999600d7b010/data/POTENTIAL_UZH#L68
+Si  ALLELECTRON ALL
+6 8 0
+      0.44000000   0
+     0
+# P [0|6s9p]
+# SOURCE: https://github.com/cp2k/cp2k/raw/4e96ea1a003ec3cd53f7ede84b94999600d7b010/data/POTENTIAL_UZH#L72
+P  ALLELECTRON ALL
+6 9 0
+      0.43000000   0
+     0
+# S [0|6s10p]
+# SOURCE: https://github.com/cp2k/cp2k/raw/4e96ea1a003ec3cd53f7ede84b94999600d7b010/data/POTENTIAL_UZH#L76
+S  ALLELECTRON ALL
+6 10 0
+      0.42000000   0
+     0
+# Na [0|5s6p]
+# SOURCE: https://github.com/cp2k/cp2k/raw/4e96ea1a003ec3cd53f7ede84b94999600d7b010/data/POTENTIAL_UZH#L56
+Na  ALLELECTRON ALL
+5 6 0
+      0.24631780   0
+     0
+# B [0|4s1p]
+# SOURCE: https://github.com/cp2k/cp2k/raw/4e96ea1a003ec3cd53f7ede84b94999600d7b010/data/POTENTIAL_UZH#L32
+B  ALLELECTRON ALL
+4 1 0
+      0.43392956   0
+     0
+# Cl [0|6s11p]
+# SOURCE: https://github.com/cp2k/cp2k/raw/4e96ea1a003ec3cd53f7ede84b94999600d7b010/data/POTENTIAL_UZH#L80
+Cl  ALLELECTRON ALL
+6 11 0
+      0.41000000   0
+     0
+
